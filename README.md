@@ -7,6 +7,8 @@
   <p align="center">
     <a href="https://linkedin.com/in/sonu-kumar-65149b347"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="mailto:sonu919943@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+    <a href="https://sonukumar.dev/"><img src="https://img.shields.io/badge/Portfolio-0F52BA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://sonukumar.dev/Sonu-Kumar-Shah-CV.pdf"><img src="https://img.shields.io/badge/Resume-0A9396?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
   </p>
 
 </div>
